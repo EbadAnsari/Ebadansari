@@ -66,18 +66,7 @@ A platform focused on online grocery and fresh produce ordering, with delivery m
 
 🔗 [Live Application](https://greeno-538b5.web.app/)
 
-### 2. Ludo Adda
-**Online Multiplayer Gaming Platform**
-
-A web-based gaming project focused on multiplayer gameplay and interactive user experiences.
-
-- React and Firebase.
-- Real-time application features.
-- Ongoing development.
-
-🔗 [Visit Ludo Adda](https://ludoadda.net/)
-
-### 3. MiniArcade
+### 2. MiniArcade
 **Browser-Based Gaming Platform**
 
 A collection of interactive games built for the web.
@@ -88,7 +77,7 @@ A collection of interactive games built for the web.
 
 🔗 [Play MiniArcade](https://miniarcade-app.web.app/)
 
-### 4. Lung Disease Classification (LDFC)
+### 3. Lung Disease Classification (LDFC)
 **Deep Learning | Computer Vision | Vision Transformers**
 
 A lung cancer disease classification project developed using multiple deep learning architectures, progressively experimenting with different models to improve classification performance.
@@ -104,12 +93,12 @@ A lung cancer disease classification project developed using multiple deep learn
 
 🔗 [GitHub Repository](https://github.com/EbadAnsari/LDFC)
 
-### 5. Musicly
+### 4. Musicly
 **Web-Based Music Player**
 
 A music player project focused on streaming music directly through the web without requiring manual downloads.
 
-### 6. Netflix Clone
+### 5. Netflix Clone
 **Streaming Platform UI Clone**
 
 A frontend project inspired by Netflix, exploring modern web interfaces and component-based development.
