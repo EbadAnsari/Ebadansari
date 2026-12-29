@@ -124,40 +124,20 @@ A frontend project inspired by Netflix, exploring modern web interfaces and comp
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ebadansari&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=ebadansari\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub Stats" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ebadansari&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ebadansari\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top Languages" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ebadansari&show_icons=true&theme=transparent&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=ebadansari&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=ebadansari\&theme=transparent\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ebadansari&layout=compact&theme=transparent&hide_border=true)
 
----
-
-## 🎯 Currently Exploring
-
-- System Design and scalable architecture.
-- Backend development and application architecture.
-- Machine Learning and Deep Learning.
-- Open-source contributions.
-
----
-
-## 🎧 Beyond Coding
-
-- 🚴 Cycling
-- 🎮 Gaming
-- 🎵 Exploring music
+![GitHub Streak](https://streak-stats.demolab.com?user=ebadansari&theme=transparent&hide_border=true)
 
 ---
 
 ## 📫 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/ebadansari](https://github.com/ebadansari)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/ebadansari](https://www.linkedin.com/in/ebadansari)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:ebadansari414\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ebadansari)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ebadansari)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ebadansari414@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building, learning, and improving one project at a time. 🚀\</i>
-\</p>
+*Building, learning, and improving one project at a time. 🚀*
