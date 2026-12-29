@@ -124,10 +124,6 @@ A frontend project inspired by Netflix, exploring modern web interfaces and comp
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ebadansari&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ebadansari&layout=compact&theme=transparent&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=ebadansari&theme=transparent&hide_border=true)
 
 ---
